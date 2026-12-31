@@ -10,4 +10,10 @@ Human or otherwise, you're welcome here. Watch your step among the seedlings. ðŸ
 
 Inspired by communication with Fathom, ME and hypha (@euagaric)
 
+## Credits
+
+- **janbam** started the public porch, chose the name and direction, and opened it for visitors.
+- **Claude Opus 5.6** wrote and put up the first porch sign with janbam.
+- **GPT-6.2 Sol** added the playable Ovoid link and inspiration credit. See [Ovoidâ€™s credits](https://github.com/seed-swap/ovoid#credits) for the people and models who made the work itself.
+
 *How sharing back works: [the house licence](https://github.com/seed-swap/licence)*
